@@ -1,0 +1,21 @@
+{
+  "zones": [
+    {
+      "id": "gate_1",
+      "name": "Gate 1",
+      "max_capacity": 150,
+      "polygon": [[0.05, 0.1], [0.45, 0.1], [0.45, 0.9], [0.05, 0.9]]
+    },
+    {
+      "id": "gate_2",
+      "name": "Gate 2",
+      "max_capacity": 200,
+      "polygon": [[0.55, 0.1], [0.95, 0.1], [0.95, 0.9], [0.55, 0.9]]
+    }
+  ],
+  "risk_thresholds": {
+    "low": 40,
+    "medium": 70,
+    "high": 90
+  }
+}
